@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Second Draft</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="screen-title" class="screen active">
+      <div class="card title-card">
+        <h1 class="title">
+          <span class="title-swap"><span class="first">First</span><span class="second">Second</span></span>
+          Draft
+        </h1>
+        <p class="meta">A short game · about 15 minutes</p>
+        <div class="actions">
+          <button id="btn-begin" type="button" class="btn">Begin</button>
+          <button id="btn-about" type="button" class="btn ghost">What is this?</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-about" class="screen">
+      <div class="card about-card">
+        <h2>About Second Draft</h2>
+        <p>
+          Second Draft is a short game about the stories our minds tell about us. In it, a pompous Narrator tells
+          every story in the harshest way possible, and whatever the Narrator says comes true.
+        </p>
+        <p>
+          Your job isn't to argue the Narrator into saying nice things. Over-the-top praise doesn't hold up here.
+          Your job is to catch the unfair parts and rewrite them into something <strong>fair and true</strong>.
+          Those are the only lines that hold.
+        </p>
+        <p>
+          The four kinds of unfair thinking in the game (all-or-nothing, mind-reading, fortune-telling and
+          labeling) are common thinking traps. Learning to spot them is a skill, and skills get easier with
+          practice.
+        </p>
+        <p class="care">
+          Second Draft is a place to practice. If the voice in your head ever gets heavy, you don't have to rewrite
+          it alone. Talking with someone you trust, or with a counselor or therapist, can really help.
+        </p>
+        <div class="actions">
+          <button id="btn-about-back" type="button" class="btn">Back</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="screen-game" class="screen">
+      <div class="chapter-bar">
+        <span id="chapter"></span>
+        <span id="progress"></span>
+      </div>
+      <div id="world" class="world"></div>
+      <div id="notes" class="notes"></div>
+      <div class="page">
+        <div class="narrator-tag">The Narrator · feeling <span id="mood"></span></div>
+        <div id="story" class="story" aria-live="polite"></div>
+        <div id="controls" class="controls"></div>
+      </div>
+    </section>
+
+    <div id="toast" class="toast" role="status"></div>
+
+    <script src="scenes.js"></script>
+    <script src="engine.js"></script>
+  </body>
+</html>
